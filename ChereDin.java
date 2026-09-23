@@ -1,17 +1,19 @@
 class A{
 
-    A show(){
-        System.out.println("Showing");
+    int ax;
+
+    A show(int n){
+        this.ax = n;
         return this;
     }
     void display(){
-        System.out.println("Displaying");
+        System.out.println("Output: "+ax);
     }
 }
 
 class Testing{
     public static void main(String [] args){
         A obj1 = new A();
-        obj1.show().display();
+        obj1.show(5).display();
     }
 }
