@@ -1,0 +1,10 @@
+class SingleTone{
+    private SingleTone(){
+    }
+}
+
+class TestSingle{
+    public static void main(String[] args){
+
+    }
+}

@@ -1,5 +1,3 @@
-import java.nio.channels.Pipe.SourceChannel;
-
 class fractions{
     private int num;
     private int den;
@@ -36,6 +34,21 @@ class fractions{
     public void show(){
         System.out.println("The Fraction is "+this.num+"/"+this.den);
     }
+
+    void add (fractions obj){
+        this.num = this.num*obj.den + this.den*obj.num;
+        this.den = this.den*obj.den;
+        System.out.println("The Fraction is "+this.num+"/"+this.den);
+    }
+
+    public boolean isEqual (fractions ob){
+        if ((this.num*ob.den) == (ob.num/this.den)){
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
 }
 
 class Test{
@@ -55,6 +68,22 @@ class Test{
         System.out.println();
         System.out.println("The copied method is called");
         f2.copy(f4);
+
+        System.out.println();
+        System.out.println("The fractions are: ");
         f2.show();
+        f3.show();
+        System.out.println("The Added Fraction is: ");
+        f3.add(f2);
+
+        System.out.println("*************");
+        f1.show();
+        f2.show();
+        if (f1.isEqual(f2)){
+            System.out.println("Equal");
+        }
+        else{
+            System.out.println("Not Equal");
+        }
     }
 }
