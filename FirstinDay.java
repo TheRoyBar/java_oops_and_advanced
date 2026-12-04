@@ -4,16 +4,16 @@ class A{
         ax =x;
         System.out.println("Constructor A "+ax);
     }
-    void show(){
+    void show(int a){
         System.out.println("AAAAAAA");
     }
 }
 
 class B extends A{
-    protected int bx;
+    protected int ax;
     B(int y){
         super(y);
-        this.bx = y;
+        this.ax = y;
         System.out.println("Constructor-B "+bx);
     }
     void show(){

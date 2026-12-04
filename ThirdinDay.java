@@ -23,5 +23,7 @@ class Test{
         ob2.show();
         B ob3 = new C();
         ob3.show();
+
+
     }
 }
